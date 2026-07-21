@@ -1,3 +1,16 @@
+<div align="center">
+  <h1><code>X-Ray-Image-and-Report-Generation<span class="cursor">_</span></code></h1>
+  <p><b>Automated radiology diagnostic system combining YOLOv8 and NLP.</b></p>
+  <p>
+    <a href="https://varun-portfolio-eta.vercel.app/" target="_blank">
+      <img src="https://img.shields.io/badge/Varun_Rana-Portfolio-10b981?style=for-the-badge&logoColor=000000" alt="Portfolio" />
+    </a>
+  </p>
+</div>
+
+<br>
+
+### `[01]` system_overview
 # 🫁 Pneumonia Detector (X-Ray Image & Report Generation)
 
 > Automated radiology diagnostic system combining YOLOv8 for pneumonia detection with Transformer-based NLP for medical report generation.
@@ -76,3 +89,10 @@ MIT License - feel free to use for research and educational purposes.
 ## 📫 Contact
 
 **Varun Rana** — [varunrana.business@gmail.com](mailto:varunrana.business@gmail.com)
+
+<br>
+
+---
+<div align="center">
+  <sub>Built by <a href="https://github.com/varunrana04">Varun Rana</a>. <i>(Because someone has to keep the loss curve going down).</i></sub>
+</div>
